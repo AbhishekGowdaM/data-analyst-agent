@@ -1,0 +1,49 @@
+Order ID,Sale Date ,Product Name, Category,Qty,Unit Price ($),Total Sales,Payment Mode,Customer Type
+ORD-1001,2026-01-03,Whole Milk 1L, dairy ,2,$2.50,$5.00,Cash,Walk-in
+ORD-1002,2026-01-05,Sourdough Bread,Bakery,1,$4.50,$4.50,Card,Regular
+ORD-1003,01/08/2026,Green Tea Pack,Beverages,3,$3.00,$9.00,UPI,Regular
+ORD-1004,2026-01-10,Potato Chips 150g, snacks ,4,$1.75,$7.00,Cash,Walk-in
+ORD-1005,2026-01-12,Dish Soap 500ml,Household,2,$3.25,$6.50,Card,Regular
+ORD-1006,2026-01-15,Arabica Coffee 250g,Beverages,2,$8.50,$17.00,UPI,Regular
+ORD-1007,2026-01-18,Cheddar Cheese 200g,Dairy,1,$4.20,$4.20,Card,Walk-in
+ORD-1008,2026-01-20,Chocolate Cookies,Snacks,5,$2.20,$11.00,Cash,Walk-in
+ORD-1009,2026-01-22,Croissant Pack,Bakery,2,$5.00,$10.00,,Regular
+ORD-1010,2026-01-25,Laundry Detergent,Household,1,"$12.50","$12.50",Card,Regular
+ORD-1011,2026-01-28,Orange Juice 1L,Beverages,3,$3.50,,UPI,
+ORD-1011,2026-01-28,Orange Juice 1L,Beverages,3,$3.50,,UPI,
+ORD-1012,2026-01-30,Greek Yogurt,Dairy,4,$2.00,$8.00,Cash,Walk-in
+ORD-1013,2026-02-02,Arabica Coffee 250g,Beverages,3,$8.50,$25.50,Card,Regular
+ORD-1014,02/05/2026,Whole Milk 1L,Dairy,5,$2.50,$12.50,Cash,Regular
+ORD-1015,2026-02-07,Salted Pretzels,Snacks,3,$2.50,$7.50,UPI,Walk-in
+ORD-1016,2026-02-10,Paper Towels 4pk,Household,2,$6.00,$12.00,Card,Regular
+ORD-1017,14-Feb-2026,Sourdough Bread,Bakery,4,$4.50,$18.00,UPI,Regular
+ORD-1018,2026-02-16,Green Tea Pack,Beverages,2,$3.00,$6.00,Cash,Walk-in
+ORD-1019,2026-02-19,Cheddar Cheese 200g,Dairy,3,$4.20,$12.60,Card,Regular
+ORD-1020,2026-02-21,Chocolate Cookies,Snacks,6,$2.20,$13.20,UPI,Regular
+ORD-1021,2026-02-24,Trash Bags 30ct,Household,2,$5.50,$11.00,Cash,Walk-in
+ORD-1022,2026-02-26,Croissant Pack,Bakery,3,$5.00,$15.00,Card,Regular
+ORD-1023,2026-02-28,Orange Juice 1L,Beverages,4,$3.50,$14.00,UPI,Regular
+ORD-1023,2026-02-28,Orange Juice 1L,Beverages,4,$3.50,$14.00,UPI,Regular
+ORD-1024,not_a_date,Broken Row Item,Snacks,2,$3.00,$6.00,Cash,Walk-in
+ORD-1025,2026-03-01,Arabica Coffee 250g,Beverages,4,$8.50,$34.00,Card,Regular
+ORD-1026,2026/03/03,Whole Milk 1L,Dairy,6,$2.50,$15.00,UPI,Regular
+ORD-1027,2026-03-05,Sourdough Bread,Bakery,3,$4.50,$13.50,Cash,Walk-in
+ORD-1028,2026-03-07,Potato Chips 150g,Snacks,8,$1.75,$14.00,UPI,Walk-in
+ORD-1029,2026-03-09,Laundry Detergent,Household,2,$12.50,$25.00,Card,Regular
+ORD-1030,2026-03-11,Greek Yogurt,Dairy,5,$2.00,$10.00,Cash,Regular
+ORD-1031,2026-03-13,Green Tea Pack,Beverages,5,$3.00,$15.00,UPI,Regular
+ORD-1032,2026-03-15,Chocolate Cookies,Snacks,4,$2.20,$8.80,Card,Walk-in
+ORD-1033,2026-03-17,Paper Towels 4pk,Household,3,$6.00,$18.00,UPI,Regular
+ORD-1034,2026-03-19,Croissant Pack,Bakery,4,$5.00,$20.00,Card,Regular
+ORD-1035,2026-03-21,Orange Juice 1L,Beverages,6,$3.50,$21.00,UPI,Regular
+ORD-1036,2026-03-22,Cheddar Cheese 200g,Dairy,2,$4.20,$8.40,Cash,Walk-in
+ORD-1037,2026-03-24,Salted Pretzels,Snacks,5,$2.50,$12.50,Card,Regular
+ORD-1038,2026-03-25,Dish Soap 500ml,Household,4,$3.25,$13.00,UPI,Regular
+ORD-1039,2026-03-26,Arabica Coffee 250g,Beverages,5,$8.50,$42.50,Card,Regular
+ORD-1040,2026-03-27,Sourdough Bread,Bakery,5,$4.50,$22.50,UPI,Regular
+ORD-1041,2026-03-28,Whole Milk 1L,Dairy,4,$2.50,$10.00,Cash,Walk-in
+ORD-1042,2026-03-29,Chocolate Cookies,Snacks,7,$2.20,$15.40,UPI,Regular
+ORD-1043,2026-03-30,Bad Price Item,Snacks,2,abc,xyz,Cash,Walk-in
+,,,,,,,,
+ORD-1044,2026-03-30,Negative Qty Item,Dairy,-3,$2.50,-$7.50,Cash,Walk-in
+ORD-1045,2026-03-31,Trash Bags 30ct,Household,3,$5.50,$16.50,Card,Regular

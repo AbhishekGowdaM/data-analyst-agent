@@ -1,0 +1,8 @@
+streamlit>=1.59.2
+pandas>=2.3.2
+plotly>=6.0.0
+google-genai>=2.12.1
+fpdf2>=2.8.0
+kaleido>=1.0.0
+python-dotenv>=1.2.2
+pytest>=9.2.0
